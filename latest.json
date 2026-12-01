@@ -23,20 +23,20 @@
     },
     "swift-folio": {
       "name": "SWIFT Folio",
-      "version": "0.1.1",
-      "tag": "folio-v0.1.1",
+      "version": "0.1.2",
+      "tag": "folio-v0.1.2",
       "platforms": {
         "win32": {
           "kind": "nsis",
-          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/folio-v0.1.1/SWIFT-Folio-Setup-0.1.1.exe",
-          "sha256": "2958f69d5d5b86dda240d3f19c115c24c3a4a1203c995ef399828399d5b82e86",
-          "size": 125161810
+          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/folio-v0.1.2/SWIFT-Folio-Setup-0.1.2.exe",
+          "sha256": "cc8268cb78d89e103f8bb432da78752ce0c18ba673f43788578ba40e5518b1b7",
+          "size": 125160121
         },
         "linux": {
           "kind": "appimage",
-          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/folio-v0.1.1/SWIFT-Folio-0.1.1.AppImage",
-          "sha256": "5776ad305b3dd88f0739c2b663a4983204cc08f53c903716091e3c297cc0f423",
-          "size": 132202117
+          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/folio-v0.1.2/SWIFT-Folio-0.1.2.AppImage",
+          "sha256": "1131d851f4e38b4def10d6fc10937e127982ce09425b183d5b9f6895d1f664c3",
+          "size": 131991943
         }
       }
     }

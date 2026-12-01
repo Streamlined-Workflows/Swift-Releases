@@ -18,8 +18,8 @@ only. Other official S.W.I.F.T. launchers may be published here later, each with
    - Windows (64-bit): `SWIFT-Workflows-Launcher-Setup-<version>.exe`
    - Linux (64-bit): `SWIFT-Workflows-Launcher-<version>.AppImage` (`chmod +x` it, then run it)
 2. Open the Launcher, sign in, and open the apps you have from there.
-3. SWIFT Folio needs **SWIFT Folio 0.1.2 or later** to find SWIFT Workflows Launcher. SWIFT Folio 0.1.1 looks only for
-   the old SWIFT Launcher.
+3. Use **SWIFT Folio 0.1.2 or later** with SWIFT Workflows Launcher. SWIFT Folio 0.1.1 looks only for the old SWIFT
+   Launcher; Folio 0.1.2 looks only for SWIFT Workflows Launcher.
 
 The installers are not code-signed yet. On Windows, SmartScreen warns the first time: choose **More info**, then
 **Run anyway**.
