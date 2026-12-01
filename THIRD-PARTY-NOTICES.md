@@ -6,10 +6,11 @@ here: it is proprietary (see [LICENSE](LICENSE)).
 
 Contents:
 
-1. Electron and Chromium (SWIFT Launcher and SWIFT Folio)
-2. Montserrat font (SWIFT Folio)
+1. Electron and Chromium (SWIFT Workflows Launcher and SWIFT Folio)
+2. Montserrat font (SWIFT Workflows Launcher and SWIFT Folio)
 3. Packages in SWIFT Folio
 4. Packages in SWIFT Folio's card designer
+5. Packages in SWIFT Workflows Launcher
 
 Where a package offers a choice of licences, S.W.I.F.T. uses it under the first permissive one listed (for
 example, JSZip under MIT).
@@ -46,7 +47,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ## 2. Montserrat font
 
-SWIFT Folio bundles the Montserrat font, from @fontsource/montserrat.
+SWIFT Workflows Launcher and SWIFT Folio bundle the Montserrat font, from @fontsource/montserrat.
 
 ```text
 Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat) Montserrat-Italic[wght].ttf: Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)
@@ -2953,4 +2954,34 @@ ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
 WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
 ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+```
+
+## 5. Packages in SWIFT Workflows Launcher
+
+SWIFT Workflows Launcher 0.2.0 bundles, besides Electron and Montserrat:
+
+```text
+jose@5.10.0 (MIT)
+
+The MIT License (MIT)
+
+Copyright (c) 2018 Filip Skokan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ```

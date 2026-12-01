@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "apps": {
-    "swift-launcher": {
-      "name": "SWIFT Launcher",
-      "version": "0.1.0",
-      "tag": "launcher-v0.1.0",
+    "swift-workflows-launcher": {
+      "name": "SWIFT Workflows Launcher",
+      "version": "0.2.0",
+      "tag": "workflows-launcher-v0.2.0",
       "platforms": {
         "win32": {
           "kind": "nsis",
-          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/launcher-v0.1.0/SWIFT-Launcher-Setup-0.1.0.exe",
-          "sha256": "afa484376a2da968d8285e3c53f0c919486cc38dd9a2a93bdd3793f9176f5c00",
-          "size": 119769611
+          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/workflows-launcher-v0.2.0/SWIFT-Workflows-Launcher-Setup-0.2.0.exe",
+          "sha256": "e9800862fd7248daceda623df6b8735115777316a01463c07b47b11e39419fc1",
+          "size": 119772553
         },
         "linux": {
           "kind": "appimage",
-          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/launcher-v0.1.0/SWIFT-Launcher-0.1.0.AppImage",
-          "sha256": "385219aa54b5126705749df56edbdcfe0b55a4df73fcccb5a0bfad0ecef2f685",
-          "size": 125580775
+          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/workflows-launcher-v0.2.0/SWIFT-Workflows-Launcher-0.2.0.AppImage",
+          "sha256": "dbaa10fc503c376360989e49f55384a46a8d4a5bd109cda44720817d70173b0a",
+          "size": 125362926
         }
       }
     },
