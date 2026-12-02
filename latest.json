@@ -42,14 +42,14 @@
     },
     "swift-workflows-division": {
       "name": "SWIFT Workflows (division)",
-      "version": "0.1.0",
-      "tag": "workflows-division-v0.1.0",
+      "version": "0.1.1",
+      "tag": "workflows-division-v0.1.1",
       "platforms": {
         "any": {
           "kind": "division",
-          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/workflows-division-v0.1.0/swift-workflows-division-0.1.0.swdiv",
-          "sha256": "b49e0d53ad737b0eccacb84aecc2da48a0de171c09aecb03a5f92780f0884b81",
-          "size": 367520
+          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/workflows-division-v0.1.1/swift-workflows-division-0.1.1.swdiv",
+          "sha256": "3deb9aba1d463998e55c6f86d5af64a27fa684d3f3385084c1b78b21c86b76f9",
+          "size": 366224
         }
       }
     },
