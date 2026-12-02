@@ -42,27 +42,27 @@
     },
     "swift-workflows-division": {
       "name": "SWIFT Workflows (division)",
-      "version": "0.1.0",
-      "tag": "workflows-division-v0.1.0",
+      "version": "0.1.1",
+      "tag": "workflows-division-v0.1.1",
       "platforms": {
         "any": {
           "kind": "division",
-          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/workflows-division-v0.1.0/swift-workflows-division-0.1.0.swdiv",
-          "sha256": "b49e0d53ad737b0eccacb84aecc2da48a0de171c09aecb03a5f92780f0884b81",
-          "size": 367520
+          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/workflows-division-v0.1.1/swift-workflows-division-0.1.1.swdiv",
+          "sha256": "3deb9aba1d463998e55c6f86d5af64a27fa684d3f3385084c1b78b21c86b76f9",
+          "size": 366224
         }
       }
     },
     "swift-studio-division": {
       "name": "SWIFT Studio (division)",
-      "version": "0.1.0",
-      "tag": "studio-division-v0.1.0",
+      "version": "0.2.0",
+      "tag": "studio-division-v0.2.0",
       "platforms": {
         "any": {
           "kind": "division",
-          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/studio-division-v0.1.0/swift-studio-division-0.1.0.swdiv",
-          "sha256": "18e08dd09490765d6d74db30eaa22712fdb3030eac7f097746a6bac77cf3d503",
-          "size": 391515
+          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/studio-division-v0.2.0/swift-studio-division-0.2.0.swdiv",
+          "sha256": "0ff693f14700ea39f02908b43102018e757792e88f9dee705338e6f73b9a7c15",
+          "size": 393511
         }
       }
     },
