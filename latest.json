@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "apps": {
     "swift-workflows-launcher": {
       "name": "SWIFT Workflows Launcher",
@@ -37,6 +37,71 @@
           "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/folio-v0.1.2/SWIFT-Folio-0.1.2.AppImage",
           "sha256": "1131d851f4e38b4def10d6fc10937e127982ce09425b183d5b9f6895d1f664c3",
           "size": 131991943
+        }
+      }
+    },
+    "swift-workflows-division": {
+      "name": "SWIFT Workflows (division)",
+      "version": "0.1.0",
+      "tag": "workflows-division-v0.1.0",
+      "platforms": {
+        "any": {
+          "kind": "division",
+          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/workflows-division-v0.1.0/swift-workflows-division-0.1.0.swdiv",
+          "sha256": "b49e0d53ad737b0eccacb84aecc2da48a0de171c09aecb03a5f92780f0884b81",
+          "size": 367520
+        }
+      }
+    },
+    "swift-studio-division": {
+      "name": "SWIFT Studio (division)",
+      "version": "0.1.0",
+      "tag": "studio-division-v0.1.0",
+      "platforms": {
+        "any": {
+          "kind": "division",
+          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/studio-division-v0.1.0/swift-studio-division-0.1.0.swdiv",
+          "sha256": "18e08dd09490765d6d74db30eaa22712fdb3030eac7f097746a6bac77cf3d503",
+          "size": 391515
+        }
+      }
+    },
+    "swift-gaming-division": {
+      "name": "SWIFT Gaming (division)",
+      "version": "0.1.0",
+      "tag": "gaming-division-v0.1.0",
+      "platforms": {
+        "any": {
+          "kind": "division",
+          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/gaming-division-v0.1.0/swift-gaming-division-0.1.0.swdiv",
+          "sha256": "d3e6c961b48ac19de47c1081fd3dce1d8dd17908999ddd898dc35f955126deef",
+          "size": 380872
+        }
+      }
+    },
+    "swift-academy-division": {
+      "name": "SWIFT Academy (division)",
+      "version": "0.1.0",
+      "tag": "academy-division-v0.1.0",
+      "platforms": {
+        "any": {
+          "kind": "division",
+          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/academy-division-v0.1.0/swift-academy-division-0.1.0.swdiv",
+          "sha256": "a7f01357ad6b3b1fefe93d6b07fa2fed85d51a439247e8f3066b2917d6cb7aa4",
+          "size": 373502
+        }
+      }
+    },
+    "swift-portfolio-division": {
+      "name": "SWIFT Portfolio (division)",
+      "version": "0.1.0",
+      "tag": "portfolio-division-v0.1.0",
+      "platforms": {
+        "any": {
+          "kind": "division",
+          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/portfolio-division-v0.1.0/swift-portfolio-division-0.1.0.swdiv",
+          "sha256": "2ae489eec4b068f5af146b0f7c0d9f7be17a41e932564f9374535b2f73158006",
+          "size": 382444
         }
       }
     }

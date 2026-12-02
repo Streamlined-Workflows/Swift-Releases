@@ -51,6 +51,11 @@ new Launcher.
   (`swift-workflows-launcher`, `swift-folio`), with each installer's kind, download address, SHA-256 and size in
   bytes. It changes only when a release is promoted. Installing apps from inside the Launcher is planned to read it and
   refuse a file whose SHA-256 does not match; no released app reads it yet.
+- **SWIFT Ecosystem division packs** (`swift-workflows-division`, `swift-studio-division`, `swift-gaming-division`,
+  `swift-academy-division`, `swift-portfolio-division`) are released the same way, tagged `<division>-division-v<version>`
+  (for example `gaming-division-v0.1.0`), with the `.swdiv` file as the only attachment and "Set as the latest release"
+  turned off. Their `latest.json` entries use platform `any` with kind `division`. SWIFT Ecosystem reads `latest.json`
+  from `main` and installs a pack only if its size and SHA-256 match.
 
 ## Licence
 
