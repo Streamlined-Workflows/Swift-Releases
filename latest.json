@@ -74,14 +74,14 @@
     },
     "swift-studio-division": {
       "name": "SWIFT Studio (division)",
-      "version": "0.2.0",
-      "tag": "studio-division-v0.2.0",
+      "version": "0.2.1",
+      "tag": "studio-division-v0.2.1",
       "platforms": {
         "any": {
           "kind": "division",
-          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/studio-division-v0.2.0/swift-studio-division-0.2.0.swdiv",
-          "sha256": "0ff693f14700ea39f02908b43102018e757792e88f9dee705338e6f73b9a7c15",
-          "size": 393511
+          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/studio-division-v0.2.1/swift-studio-division-0.2.1.swdiv",
+          "sha256": "bf6cb39a8feedc0d45b749ced053ab96b0974b00f4a9a9c342f74e96b626f72e",
+          "size": 393532
         }
       }
     },
