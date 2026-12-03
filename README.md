@@ -6,6 +6,7 @@ version of each application.
 
 | Application | What it is |
 |---|---|
+| **SWIFT Ecosystem Launcher** | One launcher that houses the S.W.I.F.T. divisions you choose (Workflows, Studio, Gaming, Academy, Portfolio), each as its own tab. It installs each division's pack (`.swdiv`) from this repository |
 | **SWIFT Workflows Launcher** | The launcher for S.W.I.F.T.'s workflow applications, such as SWIFT Folio. Install this first: SWIFT Folio opens only from it |
 | **SWIFT Folio** | A desktop app to read, write, convert and build documents (part of S.W.I.F.T. Developer Tools) |
 
@@ -40,8 +41,8 @@ new Launcher.
 
 ## How releases are laid out
 
-- One GitHub Release per application and version, tagged `workflows-launcher-v<version>` or `folio-v<version>`
-  (`launcher-v0.1.0` is the retired SWIFT Launcher).
+- One GitHub Release per application and version, tagged `ecosystem-launcher-v<version>`, `workflows-launcher-v<version>`,
+  `folio-v<version>` or `<division>-division-v<version>` (`launcher-v0.1.0` is the retired SWIFT Launcher).
 - Each release has the installers for each platform and a `SHA256SUMS-<app>-<version>.txt` (for example
   `SHA256SUMS-workflows-launcher-0.2.0.txt`).
 - Only SWIFT Workflows Launcher releases are marked **Latest**, so `/releases/latest` always opens the Launcher (SWIFT

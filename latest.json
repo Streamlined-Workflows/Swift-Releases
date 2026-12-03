@@ -1,7 +1,26 @@
 {
   "schema": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "apps": {
+    "swift-ecosystem-launcher": {
+      "name": "SWIFT Ecosystem Launcher",
+      "version": "0.1.0",
+      "tag": "ecosystem-launcher-v0.1.0",
+      "platforms": {
+        "win32": {
+          "kind": "nsis",
+          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/ecosystem-launcher-v0.1.0/SWIFT-Ecosystem-Launcher-Setup-0.1.0.exe",
+          "sha256": "10fceafd4fa79681756d5826a19d5371c2da611383143bb2e15ad3e270c092ae",
+          "size": 119780905
+        },
+        "linux": {
+          "kind": "appimage",
+          "url": "https://github.com/Streamlined-Workflows/Swift-Releases/releases/download/ecosystem-launcher-v0.1.0/SWIFT-Ecosystem-Launcher-0.1.0.AppImage",
+          "sha256": "d54a9977dc2c6d3e21c8be18736b5459f2f03bc174214aaa3b41e1c6531eb570",
+          "size": 125633610
+        }
+      }
+    },
     "swift-workflows-launcher": {
       "name": "SWIFT Workflows Launcher",
       "version": "0.2.0",
